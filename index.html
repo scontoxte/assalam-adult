@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسابقة جمعية السلام ميزاغو - قسم الكبار</title>
+<meta name="claude:search" content="Bilingual Arabic and Italian Islamic knowledge quiz for adults with 62 multiple-choice questions in five categories. A person picks a category or a random quiz, answers one question at a time, sees instant feedback, then gets a score, a review of wrong answers and a printable certificate. Emerald and gold design with light and dark mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand" id="brand" role="button" tabindex="0" aria-label="الرئيسية / Home">
+    <img src="logo.svg" alt="" width="40" height="40">
+    <div>
+      <div class="brand-ar">جمعية السلام ميزاغو</div>
+      <div class="brand-it" dir="ltr">Associazione Assalam Mezzago</div>
+    </div>
+  </div>
+  <button id="themeBtn" class="icon-btn" aria-label="الوضع الليلي / Modalità scura" title="الوضع الليلي / Modalità scura">🌓</button>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="foot">
+  <span>جمعية السلام ميزاغو</span> · <span dir="ltr">Associazione Assalam Mezzago</span>
+</footer>
+<noscript>يلزم تفعيل JavaScript / È necessario abilitare JavaScript</noscript>
+<script src="config.js"></script>
+<script src="data/questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
